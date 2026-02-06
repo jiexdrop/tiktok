@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b6xbteg8q820a"]
+
+[ext_resource type="Script" uid="uid://c6t3dj4a3gj1n" path="res://scripts/ball.gd" id="1_cxlvu"]
+[ext_resource type="Texture2D" uid="uid://c25uxfwrpd40o" path="res://images/ball.png" id="2_f7cbr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2vtbt"]
+radius = 22.022715
+
+[node name="Ball" type="CharacterBody2D" unique_id=796336245]
+script = ExtResource("1_cxlvu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=685618710]
+shape = SubResource("CircleShape2D_2vtbt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1057964984]
+texture = ExtResource("2_f7cbr")
