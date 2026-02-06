@@ -1,3 +1,3 @@
 extends Node
 
-var number_balls = 100
+var number_balls = 10

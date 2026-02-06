@@ -1,12 +1,6 @@
 [gd_scene format=3 uid="uid://brryqh4aljtmi"]
 
 [ext_resource type="Script" uid="uid://bmgffe3faq64l" path="res://scripts/tik_tok.gd" id="1_2vtbt"]
-[ext_resource type="Script" uid="uid://beqxoxgr5bhcu" path="res://scripts/lazer.gd" id="2_q51v2"]
-[ext_resource type="AudioStream" uid="uid://b3nbwherisc7f" path="res://sounds/charge.mp3" id="3_dxeok"]
-[ext_resource type="AudioStream" uid="uid://kcvryuo6ks5x" path="res://sounds/lazer.mp3" id="3_wc1hf"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_q51v2"]
-size = Vector2(20, 973)
 
 [node name="LaserSiege" type="Node2D" unique_id=1286676325]
 script = ExtResource("1_2vtbt")
@@ -20,23 +14,4 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 38
-text = "Number of collisions:"
 horizontal_alignment = 1
-
-[node name="Lazer" type="Node2D" parent="." unique_id=1756553055]
-script = ExtResource("2_q51v2")
-
-[node name="Area2D" type="Area2D" parent="Lazer" unique_id=1486487866]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Lazer/Area2D" unique_id=672010453]
-position = Vector2(0, 476.5)
-shape = SubResource("RectangleShape2D_q51v2")
-
-[node name="ChargeSound" type="AudioStreamPlayer" parent="Lazer" unique_id=1256338880]
-stream = ExtResource("3_dxeok")
-
-[node name="FireSound" type="AudioStreamPlayer" parent="Lazer" unique_id=1395058971]
-
-[node name="HitSound" type="AudioStreamPlayer" parent="Lazer" unique_id=1259817561]
-stream = ExtResource("3_wc1hf")
-max_polyphony = 16
