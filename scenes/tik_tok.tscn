@@ -7,11 +7,19 @@ script = ExtResource("1_2vtbt")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1423477084]
 
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=1487072492]
+offset_left = 78.0
+offset_top = 72.0
+offset_right = 474.0
+offset_bottom = 156.0
+
 [node name="Label" type="Label" parent="CanvasLayer" unique_id=1603919026]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = 89.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 38
+text = "Yo"
 horizontal_alignment = 1

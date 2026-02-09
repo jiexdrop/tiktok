@@ -3,7 +3,7 @@ extends Node2D
 const SCREEN_WIDTH = 540
 const SCREEN_HEIGHT = 960
 const BALL_RADIUS = 20
-const NUM_BALLS = 50
+const NUM_BALLS = 100
 
 var ball_scene = preload("res://scenes/ball.tscn")
 @onready var label: Label = $CanvasLayer/Label

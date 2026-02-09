@@ -7,8 +7,9 @@ const BALL_RADIUS = 20
 enum BallType { ROCK, PAPER, SCISSORS }
 
 var ball_type: BallType
-var speed = 300.0
-var sprite: Sprite2D
+var speed = 100.0
+@onready var sprite: Sprite2D = $Sprite2D
+
 
 # --- AUDIO FIXES ---
 @onready var tok: AudioStreamPlayer2D = $Tok
@@ -39,7 +40,6 @@ func _ready():
 	if ball_type == null:
 		ball_type = [BallType.ROCK, BallType.PAPER, BallType.SCISSORS].pick_random()
 	
-	sprite = Sprite2D.new()
 	add_child(sprite)
 	update_appearance()
 	
